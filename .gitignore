@@ -24,3 +24,8 @@ hs_err_pid*
 replay_pid*
 /target/
 target/
+
+# Local TLS private key for the WebFlux development server
+/ws-26-spring-security/webflux-based-auth/src/main/resources/local-dev-keystore.p12
+/ws-26-spring-security/webflux-based-auth/src/main/resources/local-dev-cert.pem
+/ws-26-spring-security/webflux-based-auth/.local-ssl/

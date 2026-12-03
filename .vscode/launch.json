@@ -4,6 +4,27 @@
             "type": "java",
             "name": "AdminWebApplication",
             "request": "launch",
+            "mainClass": "com.arohau.webfluxbasedauth.AdminWebApplication",
+            "projectName": "webflux-based-auth"
+        },
+        {
+            "type": "java",
+            "name": "SpringJwtApplication",
+            "request": "launch",
+            "mainClass": "com.arohau.springjwtbasedauth.SpringJwtApplication",
+            "projectName": "spring-jwt-based-auth"
+        },
+        {
+            "type": "java",
+            "name": "AdminWebApplication",
+            "request": "launch",
+            "mainClass": "com.arohau.oauth2basedauth.AdminWebApplication",
+            "projectName": "oauth2-based-auth"
+        },
+        {
+            "type": "java",
+            "name": "AdminWebApplication",
+            "request": "launch",
             "mainClass": "com.arohau.ldapbasedauth.AdminWebApplication",
             "projectName": "ldap-based-auth"
         },
