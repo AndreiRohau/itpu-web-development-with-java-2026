@@ -2,6 +2,26 @@
     "configurations": [
         {
             "type": "java",
+            "name": "Application",
+            "request": "launch",
+            "mainClass": "com.arohau.springrestswagger.Application",
+            "projectName": "ws-29-spring-rest"
+        },
+        {
+            "type": "java",
+            "name": "Application",
+            "request": "launch",
+            "mainClass": "com.arohau.springresthateoas.Application",
+            "projectName": "ws-28-spring-rest"
+        },
+        {
+            "type": "java",
+            "name": "Application",
+            "request": "launch",
+            "mainClass": "com.arohau.springrest.Application"
+        },
+        {
+            "type": "java",
             "name": "AdminWebApplication",
             "request": "launch",
             "mainClass": "com.arohau.webfluxbasedauth.AdminWebApplication",
