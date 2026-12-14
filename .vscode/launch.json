@@ -4,6 +4,13 @@
             "type": "java",
             "name": "Application",
             "request": "launch",
+            "mainClass": "com.arohau.springresthateoas.Application",
+            "projectName": "com.arohau-ws-28-spring-rest"
+        },
+        {
+            "type": "java",
+            "name": "Application",
+            "request": "launch",
             "mainClass": "com.arohau.springrestswagger.Application",
             "projectName": "ws-29-spring-rest"
         },
