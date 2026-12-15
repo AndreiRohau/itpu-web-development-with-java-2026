@@ -6,6 +6,7 @@ import com.arohau.springrestswagger.repository.EmployeeRepository;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.data.domain.Page;
 import org.springframework.data.domain.Pageable;
+import org.springframework.data.domain.Sort;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
@@ -24,8 +25,12 @@ public class EmployeeServiceImpl implements EmployeeService {
 
     @Override
     public Page<Employee> getPageable(Pageable pageable) {
-        Page<Employee> all = employeeRepository.findAll(pageable);
-        return all;
+        return employeeRepository.findAll(pageable);
+    }
+
+    @Override
+    public List<Employee> getSorted(Sort sort) {
+        return employeeRepository.findAll(sort);
     }
 
     @Override

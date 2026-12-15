@@ -3,6 +3,9 @@ package com.arohau.springrestswagger.controller;
 import com.arohau.springrestswagger.entity.Employee;
 import com.arohau.springrestswagger.service.EmployeeService;
 import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.data.domain.Page;
+import org.springframework.data.domain.Pageable;
+import org.springframework.data.domain.Sort;
 import org.springframework.web.bind.annotation.*;
 
 import java.util.List;
@@ -20,7 +23,20 @@ public class EmployeeController {
     public List<Employee> all() {
         return employeeService.getAll();
     }
-    // end::get-aggregate-root[]
+    
+    // Examples: /employees?page=0&size=2
+    //           /employees?page=0&size=2&sort=firstName,asc
+    //           /employees?page=0&size=2&sort=firstName,lastName,asc
+    @GetMapping
+    public Page<Employee> all(Pageable pageable) {
+        return employeeService.getPageable(pageable);
+    }
+
+    // Example: /employees/sorted?sort=lastName,desc
+    @GetMapping("/sorted")
+    public List<Employee> sorted(Sort sort) {
+        return employeeService.getSorted(sort);
+    }
 
     // Single item
     @GetMapping("/{id}")

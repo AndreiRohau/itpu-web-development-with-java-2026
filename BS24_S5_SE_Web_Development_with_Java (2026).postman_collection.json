@@ -1,0 +1,76 @@
+{
+  "info": {
+    "_postman_id": "f41fc00d-19c9-4b79-b1a1-e3f1141eb265",
+    "name": "BS24_S5_SE_Web_Development_with_Java (2026)",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "30606564"
+  },
+  "item": [
+    {
+      "name": "001_hello",
+      "item": [
+        {
+          "name": "google.com",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "google.com",
+              "host": [
+                "google",
+                "com"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "http://localhost:8080/ws-02-architecture-advanced/",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8080/ws-02-architecture-advanced/",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "ws-02-architecture-advanced",
+                ""
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "http://localhost:8080/ws-02-architecture-advanced/FrontController",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8080/ws-02-architecture-advanced/FrontController?MESSAGE=bye",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "ws-02-architecture-advanced",
+                "FrontController"
+              ],
+              "query": [
+                {
+                  "key": "MESSAGE",
+                  "value": "bye"
+                }
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    }
+  ]
+}
